@@ -2,7 +2,7 @@
 
 An interactive **Excel** dashboard exploring Samsung sales from **2021 to 2024**.
 
-![Samsung Sales Dashboard](dashboard.png)
+![Samsung Sales Dashboard](Final%20Pic.png)
 
 ## 📌 Headline numbers
 
